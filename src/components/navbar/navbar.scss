@@ -1,0 +1,76 @@
+@use "@/scss/_variable" as var;
+
+.navbar {
+  padding: 20px 0px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  // 1  .navbar .logo
+  & .logo {
+    width: 150px;
+  }
+
+  // 2  .navbar .navbar-menu
+  & .navbar-menu {
+    display: flex;
+    gap: 20px;
+    color: var.$color-01;
+    font-size: 18px;
+
+    //2-a .navbar-menu li:hover
+    & li:hover {
+      cursor: pointer;
+    }
+  }
+
+  // 3  .navbar .navbar-right
+  & .navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+
+    // 3-a  .navbar button
+    & button {
+      background: transparent;
+      color: var.$color-01;
+      padding: 10px 30px;
+      border-radius: 50px;
+      cursor: pointer;
+      border: 1px solid var.$tomato;
+      font-size: 16px;
+      transition: 0.3s;
+
+      // .navbar button :hover
+      &:hover {
+        background: var.$color-02;
+      }
+    }
+
+    //3-b .navbar .navbar-right .navbar-search-icon
+    & .navbar-search-icon {
+      position: relative;
+
+      //3-b-i .navbar .navbar-right .navbar-search-icon .dot
+      & .dot {
+        position: absolute;
+        min-width: 10px;
+        min-height: 10px;
+        background: var.$tomato;
+        border-radius: 5px;
+        top: -5px;
+        right: -5px;
+      }
+    }
+  }
+
+  // 4  .navbar .active
+  & .active {
+    background: var.$tomato;
+    border-radius: 0.5rem;
+    transition: 300ms ease;
+    font-size: 20px;
+    color: var.$color-white;
+    padding: 0.3rem;
+  }
+}

@@ -1,0 +1,46 @@
+@use "@/scss/variable" as var;
+
+header {
+  height: 34vw;
+  margin: 30px auto;
+  background: url("/header_img.png") no-repeat;
+  position: relative;
+  background-size: contain;
+
+  //1 header .header-content
+  & .header-content {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 1.5vw;
+    max-width: 50%;
+    bottom: 10%;
+    left: 6vw;
+    animation: fadeIn 3s;
+
+    // 1-a .header-content h2
+    & h2 {
+      font-weight: 500;
+      font-size: max(4.5vw, 22px);
+      color: var.$color-white;
+    }
+
+    // 1-b .header-content p
+    & p {
+      color: var.$color-white;
+      font-size: 1vw;
+    }
+
+    // 1-c .header-content button
+    & button {
+      border: none;
+      font-weight: 500;
+      color: var.$color-03;
+      padding: 1vw 2.3vw;
+      background: var.$color-white;
+      font-size: max(1vw, 13px);
+      border-radius: 15px;
+    }
+  }
+}

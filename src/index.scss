@@ -1,0 +1,35 @@
+@import url("https://fonts.googleapis..com/css2family=Outfit:weight@100..900&display=swap");
+
+// General reset style
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Outfit", sans-serif;
+}
+
+.app {
+  width: 80%;
+  margin: auto;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
