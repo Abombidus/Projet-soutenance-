@@ -1,19 +1,21 @@
 import { assets } from "@/assets/frontend_assets/assets";
 import "./foodItem.scss";
-import { useState } from "react";
+import { useContext } from "react";
+import { AppContext } from "@/context/AppContext";
 
-function FoodItem({ name, price, description, image }) {
-  const [itemCount, setItemCount] = useState(0);
+function FoodItem({ id, name, price, description, image }) {
+  const { cartItem, addToCart, removeFromCart } = useContext(AppContext);
+
   return (
     <div className="food-item">
       <div className="food-item-img-container">
         <img src={image} alt="" />
 
-        {!itemCount ? (
+        {!cartItem[id] ? (
           <img
             className="add"
             onClick={() => {
-              setItemCount((prev) => prev + 1);
+              addToCart(id);
             }}
             src={assets.add_icon_white}
             alt="Add button"
@@ -23,16 +25,16 @@ function FoodItem({ name, price, description, image }) {
             <img
               className="decrement"
               onClick={() => {
-                setItemCount((prev) => prev - 1);
+                removeFromCart(id);
               }}
               src={assets.remove_icon_red}
               alt="Decrease count button"
             />
-            <p>{itemCount}</p>
+            <p>{cartItem[id]}</p>
             <img
               className="increment"
               onClick={() => {
-                setItemCount((prev) => prev + 1);
+                addToCart(id);
               }}
               src={assets.add_icon_green}
               alt="Increase count button"

@@ -8,17 +8,16 @@
   box-shadow: 3px 4px 3px rgb(192, 189, 189);
   animation: fadeIn 1s;
 
-  // 1  .food-item .food-item-img-container
-  &.food-item-img-container {
+  // 1  .food-item .food-item-img-container img
+  & .food-item-img-container img {
+    width: 100%;
+    border-radius: 15px 15px 0px 0px;
+  }
+
+  // 2  .food-item .food-item-img-container .add
+  .food-item-img-container {
     position: relative;
 
-    // 1-a    .food-item .food-item-img-container img
-    & .food-item-img-container img {
-      width: 100%;
-      border-radius: 15px 15px 0px 0px;
-    }
-
-    // 1-b  .food-item .food-item-img-container .add
     & .add {
       position: absolute;
       bottom: 15px;
@@ -28,14 +27,12 @@
       width: 40px;
       box-shadow: 3px 4px 3px rgb(24, 23, 23);
 
-      // 1-b  .food-item .food-item-img-container .add :active
       &:active {
         transform: translateY(1px);
         opacity: 0.7;
       }
     }
 
-    // 1-c  .food-item .food-item-img-container .add :active
     & .food-item-counter {
       box-shadow: 3px 4px 3px rgb(24, 23, 23);
       position: absolute;
@@ -48,24 +45,20 @@
       border-radius: 50px;
       background: var.$color-white;
 
-      // 1-c-i  .food-item .food-item-img-container .increment
       & .increment {
         box-shadow: 3px 4px 3px rgb(110, 109, 109);
         border-radius: 50%;
 
-        // 1-c-i  .food-item .food-item-img-container .increment :active
         &:active {
           transform: translateY(1px);
           opacity: 0.7;
         }
       }
 
-      // 1-c-ii  .food-item .food-item-img-container .decrement
       & .decrement {
         box-shadow: 3px 4px 3px rgb(110, 109, 109);
         border-radius: 50%;
 
-        // 1-c-ii  .food-item .food-item-img-container .decrement :active
         &:active {
           transform: translateY(1px);
           opacity: 0.7;
@@ -74,36 +67,36 @@
     }
   }
 
-  //32.food-item .food-item-info
+  //3 .food-item .food-item-info
   & .food-item-info {
     padding: 20px;
 
-    //2-a .food-item-info .food-item-name-rating
+    //3-a .food-item-info .food-item-name-rating
     & .food-item-name-rating {
       display: flex;
       justify-content: space-between;
       align-items: center;
       margin-bottom: 10px;
 
-      //2-a-i .food-item-info .food-item-name-rating p
+      //3-a-i .food-item-info .food-item-name-rating p
       & p {
         font-size: 16px;
         font-weight: 500;
       }
 
-      //2-a-ii .food-item-info .food-item-name-rating img
+      //3-a-ii .food-item-info .food-item-name-rating img
       & img {
         width: 70px;
       }
     }
 
-    //2-b .food-item-info .food-tem-desc
+    //3-b .food-item-info .food-tem-desc
     & .food-item-desc {
       color: var.$color-07;
       font-size: 13px;
     }
 
-    //2-c .food-item-info .food-tem-price
+    //3-c .food-item-info .food-tem-price
     & .food-item-price {
       color: var.$tomato;
       font-size: 22px;
