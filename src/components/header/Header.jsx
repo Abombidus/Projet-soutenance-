@@ -12,7 +12,7 @@ const Header = () => {
           delicious meal at a time.
         </p>
 
-        <button>View Menu</button>
+        <button className="cursive">View Menu</button>
       </div>
     </header>
   );

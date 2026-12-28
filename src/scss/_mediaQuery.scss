@@ -1,12 +1,6 @@
 // Media query
 
-@mixin sm_device($size) {
-  @media (max-width: $size) {
-    @content;
-  }
-}
-
-@mixin md_device($size) {
+@mixin responsiveUI($size) {
   @media (max-width: $size) {
     @content;
   }

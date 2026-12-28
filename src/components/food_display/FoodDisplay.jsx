@@ -13,18 +13,22 @@ function FoodDisplay({ category }) {
       <h2>Top dishes near you</h2>
 
       <div className="food-display-list">
-        {food_list.map(({ id, name, price, description, image }, index) => {
-          return (
-            <FoodItem
-              key={index}
-              id={id}
-              name={name}
-              description={description}
-              price={price}
-              image={image}
-            />
-          );
-        })}
+        {food_list.map(
+          ({ id, name, price, description, image, categorie }, index) => {
+            if (category == "all" || category === categorie) {
+              return (
+                <FoodItem
+                  key={index}
+                  id={id}
+                  name={name}
+                  description={description}
+                  price={price}
+                  image={image}
+                />
+              );
+            }
+          },
+        )}
       </div>
     </div>
   );

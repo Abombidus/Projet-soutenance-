@@ -2,6 +2,7 @@ import "./index.scss";
 
 // In Component Folder
 import Navbar from "./components/navbar/Navbar";
+import Footer from "./components/footer/Footer";
 
 // In Pages Folder
 import Home from "./pages/home/Home";
@@ -12,15 +13,18 @@ import { Routes, Route } from "react-router-dom";
 
 function App() {
   return (
-    <div className="app">
-      <Navbar />
+    <>
+      <div className="app">
+        <Navbar />
 
-      <Routes>
-        <Route index path="/" element={<Home />} />
-        {/* <Route path="/cart" element={<Cart />} />  */}
-        {/* <Route path="/order" element={<PlaceOrder />} />  */}
-      </Routes>
-    </div>
+        <Routes>
+          <Route index path="/" element={<Home />} />
+          {/* <Route path="/cart" element={<Cart />} />  */}
+          {/* <Route path="/order" element={<PlaceOrder />} />  */}
+        </Routes>
+      </div>
+      <Footer />
+    </>
   );
 }
 
