@@ -149,7 +149,7 @@
   // Media Query for mobile device
   @include bp.responsiveUI(var.$mobile) {
     & .logo {
-      width: 90%;
+      width: 100%;
       position: relative;
     }
 
