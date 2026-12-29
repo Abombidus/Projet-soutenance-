@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { AppContext } from "./AppContext";
 import { food_list } from "@/assets/frontend_assets/assets";
 
@@ -17,12 +17,24 @@ const ContextProvider = (props) => {
     setCartItem((prev) => ({ ...prev, [itemId]: prev[itemId] - 1 }));
   };
 
-  useEffect(() => {
-    console.log(cartItem);
-  }, [cartItem]);
+  const getTotal = () => {
+    let totalAmount = 0;
+
+    for (const item in cartItem) {
+      if (cartItem[item] > 0) {
+        let itemInfo = food_list.find((product) => {
+          return product.id === item;
+        });
+        totalAmount += itemInfo.price * cartItem[item];
+      }
+    }
+
+    return totalAmount;
+  };
 
   const contextValue = {
     food_list,
+    getTotal,
     cartItem,
     setCartItem,
     addToCart,

@@ -149,9 +149,8 @@
   // Media Query for mobile device
   @include bp.responsiveUI(var.$mobile) {
     & .logo {
-      width: 40%;
+      width: 90%;
       position: relative;
-      margin-right: 0.5rem;
     }
 
     & &-menu {
@@ -186,9 +185,8 @@
 
     & &-right button {
       // padding: 6px 18px;
-      padding: 0.5rem;
-      font-size: 13px;
-      text-align: center;
+      padding: 1px 8px;
+      font-size: 11px;
     }
 
     & &-right .hamburger-menu {
