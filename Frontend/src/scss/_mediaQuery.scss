@@ -1,0 +1,7 @@
+// Media query
+
+@mixin responsiveUI($size) {
+  @media (max-width: $size) {
+    @content;
+  }
+}

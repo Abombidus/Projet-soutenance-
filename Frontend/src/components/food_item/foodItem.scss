@@ -1,0 +1,107 @@
+@use "@/scss/variable" as var;
+
+.food-item {
+  width: 100%;
+  margin: auto;
+  border-radius: 15px;
+  //   box-shadow: 0px 0px 10 #00000015;
+  box-shadow: 3px 4px 3px rgb(192, 189, 189);
+  animation: fadeIn 1s;
+
+  // 1  .food-item .food-item-img-container img
+  & .food-item-img-container img {
+    width: 100%;
+    border-radius: 15px 15px 0px 0px;
+  }
+
+  // 2  .food-item .food-item-img-container .add
+  .food-item-img-container {
+    position: relative;
+
+    & .add {
+      position: absolute;
+      bottom: 15px;
+      right: 15px;
+      cursor: pointer;
+      border-radius: 50%;
+      width: 40px;
+      box-shadow: 3px 4px 3px rgb(24, 23, 23);
+
+      &:active {
+        transform: translateY(1px);
+        opacity: 0.7;
+      }
+    }
+
+    & .food-item-counter {
+      box-shadow: 3px 4px 3px rgb(24, 23, 23);
+      position: absolute;
+      bottom: 15px;
+      right: 15px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 6px;
+      border-radius: 50px;
+      background: var.$color-white;
+
+      & .increment {
+        box-shadow: 3px 4px 3px rgb(110, 109, 109);
+        border-radius: 50%;
+
+        &:active {
+          transform: translateY(1px);
+          opacity: 0.7;
+        }
+      }
+
+      & .decrement {
+        box-shadow: 3px 4px 3px rgb(110, 109, 109);
+        border-radius: 50%;
+
+        &:active {
+          transform: translateY(1px);
+          opacity: 0.7;
+        }
+      }
+    }
+  }
+
+  //3 .food-item .food-item-info
+  & .food-item-info {
+    padding: 20px;
+
+    //3-a .food-item-info .food-item-name-rating
+    & .food-item-name-rating {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+
+      //3-a-i .food-item-info .food-item-name-rating p
+      & p {
+        font-size: 16px;
+        font-weight: 500;
+      }
+
+      //3-a-ii .food-item-info .food-item-name-rating img
+      & img {
+        width: 70px;
+      }
+    }
+
+    //3-b .food-item-info .food-tem-desc
+    & .food-item-desc {
+      color: var.$color-07;
+      font-size: 13px;
+    }
+
+    //3-c .food-item-info .food-tem-price
+    & .food-item-price {
+      color: var.$tomato;
+      font-size: 22px;
+      font-weight: 500;
+      margin: 10px 0px;
+    }
+  }
+}
