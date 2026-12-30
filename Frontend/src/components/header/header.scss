@@ -2,7 +2,8 @@
 @use "@/scss/mediaQuery" as bp;
 
 header {
-  height: 34vw;
+  width: 140%;
+  height: 33.5vw;
   margin: 30px auto;
   background: url("/header_img.png") no-repeat;
   position: relative;
@@ -29,7 +30,7 @@ header {
 
     // 1-b .header-content p
     & p {
-      color: var.$color-white;
+      color: var.$color-02;
       font-size: 1vw;
     }
 
@@ -52,7 +53,9 @@ header {
   // Media Query for medium device
   @include bp.responsiveUI(var.$tablette) {
     & {
-      height: 38vw;
+      height: 35vw;
+      position: relative;
+      // right: 2rem;
     }
     & .header-content {
       max-height: 65%;

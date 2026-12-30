@@ -1,5 +1,5 @@
 import basket_icon from "./basket_icon.png";
-import logo from "./logo.png";
+import logo from "./logo.PNG";
 import Aboresto from "./Aboresto.PNG";
 import AboResto2 from "./AboResto2.PNG";
 import header_img from "./header_img.png";
@@ -14,10 +14,11 @@ import menu_5 from "./menu_5.png";
 import menu_6 from "./menu_6.png";
 import menu_7 from "./menu_7.png";
 import menu_8 from "./menu_8.png";
+import menu_9 from "./menu_9.JPG";
 
-import food_1 from "./food_1.png";
-import food_2 from "./food_2.png";
-import food_3 from "./food_3.png";
+import food_1 from "./food_1.jpg";
+import food_2 from "./food_2.jpg";
+import food_3 from "./food_3.webp";
 import food_4 from "./food_4.png";
 import food_5 from "./food_5.png";
 import food_6 from "./food_6.png";
@@ -44,9 +45,14 @@ import food_26 from "./food_26.png";
 import food_27 from "./food_27.png";
 import food_28 from "./food_28.png";
 import food_29 from "./food_29.png";
-import food_30 from "./food_30.png";
+import food_30 from "./food_30.jpg";
 import food_31 from "./food_31.png";
 import food_32 from "./food_32.png";
+
+import food_33 from "./food_33.jpg";
+import food_34 from "./food_34.jpg";
+import food_35 from "./food_35.jpg";
+import food_36 from "./food_36.jpg";
 
 import add_icon_white from "./add_icon_white.png";
 import add_icon_green from "./add_icon_green.png";
@@ -122,23 +128,27 @@ export const menu_list = [
     menu_name: "Noodles",
     menu_image: menu_8,
   },
+  {
+    menu_name: "Specials",
+    menu_image: menu_9,
+  },
 ];
 
 export const food_list = [
   {
     id: "1",
-    name: "Greek salad",
+    name: "Greek Salad",
     image: food_1,
-    price: 1000,
+    price: 2000,
     description:
       "Food provides essential nutrients for overall health and well-being",
     categorie: "Salad",
   },
   {
     id: "2",
-    name: "Veg salad",
+    name: "Veg Salad",
     image: food_2,
-    price: 1500,
+    price: 1900,
     description:
       "Food provides essential nutrients for overall health and well-being",
     categorie: "Salad",
@@ -165,7 +175,7 @@ export const food_list = [
     id: "5",
     name: "Lasagna Rolls",
     image: food_5,
-    price: 1500,
+    price: 2500,
     description:
       "Food provides essential nutrients for overall health and well-being",
     categorie: "Rolls",
@@ -174,7 +184,7 @@ export const food_list = [
     id: "6",
     name: "Peri Peri Rolls",
     image: food_6,
-    price: 1450,
+    price: 2000,
     description:
       "Food provides essential nutrients for overall health and well-being",
     categorie: "Rolls",
@@ -183,7 +193,7 @@ export const food_list = [
     id: "7",
     name: "Chicken Rolls",
     image: food_7,
-    price: 2000,
+    price: 2500,
     description:
       "Food provides essential nutrients for overall health and well-being",
     categorie: "Rolls",
@@ -192,7 +202,7 @@ export const food_list = [
     id: "8",
     name: "Veg Rolls",
     image: food_8,
-    price: 1550,
+    price: 1900,
     description:
       "Food provides essential nutrients for overall health and well-being",
     categorie: "Rolls",
@@ -201,7 +211,7 @@ export const food_list = [
     id: "9",
     name: "Ripple Ice Cream",
     image: food_9,
-    price: 1450,
+    price: 2000,
     description:
       "Food provides essential nutrients for overall health and well-being",
     categorie: "Deserts",
@@ -210,7 +220,7 @@ export const food_list = [
     id: "10",
     name: "Fruit Ice Cream",
     image: food_10,
-    price: 2250,
+    price: 2500,
     description:
       "Food provides essential nutrients for overall health and well-being",
     categorie: "Deserts",
@@ -219,7 +229,7 @@ export const food_list = [
     id: "11",
     name: "Jar Ice Cream",
     image: food_11,
-    price: 1050,
+    price: 2050,
     description:
       "Food provides essential nutrients for overall health and well-being",
     categorie: "Deserts",
@@ -228,7 +238,7 @@ export const food_list = [
     id: "12",
     name: "Vanilla Ice Cream",
     image: food_12,
-    price: 1225,
+    price: 2200,
     description:
       "Food provides essential nutrients for overall health and well-being",
     categorie: "Deserts",
@@ -237,7 +247,7 @@ export const food_list = [
     id: "13",
     name: "Chicken Sandwich",
     image: food_13,
-    price: 1200,
+    price: 2800,
     description:
       "Food provides essential nutrients for overall health and well-being",
     categorie: "Sandwich",
@@ -246,7 +256,7 @@ export const food_list = [
     id: "14",
     name: "Vegan Sandwich",
     image: food_14,
-    price: 1800,
+    price: 1500,
     description:
       "Food provides essential nutrients for overall health and well-being",
     categorie: "Sandwich",
@@ -255,7 +265,7 @@ export const food_list = [
     id: "15",
     name: "Grilled Sandwich",
     image: food_15,
-    price: 1600,
+    price: 2300,
     description:
       "Food provides essential nutrients for overall health and well-being",
     categorie: "Sandwich",
@@ -264,7 +274,7 @@ export const food_list = [
     id: "16",
     name: "Bread Sandwich",
     image: food_16,
-    price: 2400,
+    price: 1500,
     description:
       "Food provides essential nutrients for overall health and well-being",
     categorie: "Sandwich",
@@ -273,7 +283,7 @@ export const food_list = [
     id: "17",
     name: "Cup Cake",
     image: food_17,
-    price: 1400,
+    price: 1050,
     description:
       "Food provides essential nutrients for overall health and well-being",
     categorie: "Cake",
@@ -282,7 +292,7 @@ export const food_list = [
     id: "18",
     name: "Vegan Cake",
     image: food_18,
-    price: 1250,
+    price: 1400,
     description:
       "Food provides essential nutrients for overall health and well-being",
     categorie: "Cake",
@@ -291,7 +301,7 @@ export const food_list = [
     id: "19",
     name: "Butterscotch Cake",
     image: food_19,
-    price: 2050,
+    price: 2000,
     description:
       "Food provides essential nutrients for overall health and well-being",
     categorie: "Cake",
@@ -309,7 +319,7 @@ export const food_list = [
     id: "21",
     name: "Garlic Mushroom ",
     image: food_21,
-    price: 1450,
+    price: 1500,
     description:
       "Food provides essential nutrients for overall health and well-being",
     categorie: "Pure Veg",
@@ -327,7 +337,7 @@ export const food_list = [
     id: "23",
     name: "Mix Veg Pulao",
     image: food_23,
-    price: 1050,
+    price: 1500,
     description:
       "Food provides essential nutrients for overall health and well-being",
     categorie: "Pure Veg",
@@ -336,7 +346,7 @@ export const food_list = [
     id: "24",
     name: "Rice Zucchini",
     image: food_24,
-    price: 1250,
+    price: 1500,
     description:
       "Food provides essential nutrients for overall health and well-being",
     categorie: "Pure Veg",
@@ -345,7 +355,7 @@ export const food_list = [
     id: "25",
     name: "Cheese Pasta",
     image: food_25,
-    price: 1250,
+    price: 2000,
     description:
       "Food provides essential nutrients for overall health and well-being",
     categorie: "Pasta",
@@ -354,7 +364,7 @@ export const food_list = [
     id: "26",
     name: "Tomato Pasta",
     image: food_26,
-    price: 1850,
+    price: 1500,
     description:
       "Food provides essential nutrients for overall health and well-being",
     categorie: "Pasta",
@@ -379,9 +389,9 @@ export const food_list = [
   },
   {
     id: "29",
-    name: "butter Noodles",
+    name: "Butter Noodles",
     image: food_29,
-    price: 1450,
+    price: 1500,
     description:
       "Food provides essential nutrients for overall health and well-being",
     categorie: "Noodles",
@@ -390,7 +400,7 @@ export const food_list = [
     id: "30",
     name: "Veg Noodles",
     image: food_30,
-    price: 1250,
+    price: 1600,
     description:
       "Food provides essential nutrients for overall health and well-being",
     categorie: "Noodles",
@@ -408,9 +418,46 @@ export const food_list = [
     id: "32",
     name: "Cooked Noodles",
     image: food_32,
-    price: 1550,
+    price: 1900,
     description:
       "Food provides essential nutrients for overall health and well-being",
     categorie: "Noodles",
+  },
+
+  {
+    id: "33",
+    name: "Oha Soup",
+    image: food_33,
+    price: 1500,
+    description:
+      "Food provides essential nutrients for overall health and well-being",
+    categorie: "Specials",
+  },
+  {
+    id: "34",
+    name: "Snail Sauce",
+    image: food_34,
+    price: 1500,
+    description:
+      "Food provides essential nutrients for overall health and well-being",
+    categorie: "Specials",
+  },
+  {
+    id: "35",
+    name: "Soya",
+    image: food_35,
+    price: 1500,
+    description:
+      "Food provides essential nutrients for overall health and well-being",
+    categorie: "Specials",
+  },
+  {
+    id: "36",
+    name: "Fried Yam & Egg Sauce",
+    image: food_36,
+    price: 1500,
+    description:
+      "Food provides essential nutrients for overall health and well-being",
+    categorie: "Specials",
   },
 ];

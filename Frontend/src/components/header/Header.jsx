@@ -5,6 +5,7 @@ const Header = () => {
     <header className="header">
       <div className="header-content">
         <h2>Order your favorite food here</h2>
+
         <p>
           Choose from a diverse menu featuring a delectable array of dishes
           crafted with the finest ingredient and culinary expertise.Our mission
@@ -12,7 +13,9 @@ const Header = () => {
           delicious meal at a time.
         </p>
 
-        <button className="cursive">View Menu</button>
+        <a href="#explore-menu">
+          <button className="btn cursive">View Menu</button>
+        </a>
       </div>
     </header>
   );

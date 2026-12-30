@@ -36,7 +36,7 @@ function Footer() {
       </div>
       <hr />
       <p className="footer-copyright">
-        Copyright 2026 &copy; Tomato.com All right reserved.
+        Copyright 2026 &copy; Savora.com All right reserved.
       </p>
     </footer>
   );

@@ -21,6 +21,18 @@ body {
   margin: auto;
 }
 
+.btn {
+  box-shadow: 3px 4px 3px rgb(66, 66, 66);
+
+  &:active {
+    box-shadow: none;
+    transform: translateY(3px);
+    background: rgb(114, 255, 71);
+    color: rgb(10, 10, 10);
+    font-weight: 600;
+    transition: 300ms ease;
+  }
+}
 a {
   text-decoration: none;
   color: inherit;
